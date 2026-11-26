@@ -14,6 +14,7 @@ public class DarkPlasma : ModItem
 	{
 		//DisplayName.SetDefault("Dark Plasma");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(8, 4));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 	
 	public override void SetDefaults()

@@ -15,6 +15,7 @@ public class GalacticaSingularity : ModItem
 		//DisplayName.SetDefault("Galactica Singularity");
 		//Tooltip.SetDefault("A shard of the cosmos");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(3, 19));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 		
 	public override void SetDefaults()

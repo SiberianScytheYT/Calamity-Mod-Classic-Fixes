@@ -14,6 +14,7 @@ public class ShadowspecBar : ModItem
 	{
 		//DisplayName.SetDefault("Shadowspec Bar");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(8, 9));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 		
 	public override void SetDefaults()

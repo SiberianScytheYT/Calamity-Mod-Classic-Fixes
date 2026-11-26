@@ -15,6 +15,7 @@ public class EffulgentFeather : ModItem
 		//DisplayName.SetDefault("Effulgent Feather");
 		//Tooltip.SetDefault("It vibrates with fluffy golden energy");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(3, 12));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 	
 	public override void SetDefaults()

@@ -14,6 +14,7 @@ namespace CalamityModClassic1Point2.Items.BrimstoneWaifu
     	public override void SetStaticDefaults()
 	 	{
 	 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(3, 11));
+		    ItemID.Sets.AnimatesAsSoul[Type] = true;
 	 	}
     	
         public override void SetDefaults()

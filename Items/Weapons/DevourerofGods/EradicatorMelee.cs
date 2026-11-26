@@ -27,7 +27,7 @@ public class EradicatorMelee : ModItem
 		Item.useTime = 19;
 		Item.knockBack = 7f;  //Ranges from 1 to 9.
 		Item.UseSound = SoundID.Item1;
-		Item.DamageType = DamageClass.Melee/* tModPorter Suggestion: Consider MeleeNoSpeed for no attack speed scaling */;  //Dictates whether the weapon can be "auto-fired".
+		Item.DamageType = DamageClass.MeleeNoSpeed;  //Dictates whether the weapon can be "auto-fired".
 		Item.height = 54;  //The height of the .png file in pixels divided by 2.
 		Item.value = 1250000;  //Value is calculated in copper coins.
 		Item.shoot = Mod.Find<ModProjectile>("EradicatorMeleeProjectile").Type;

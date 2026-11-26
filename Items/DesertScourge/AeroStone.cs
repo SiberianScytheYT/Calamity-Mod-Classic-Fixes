@@ -12,6 +12,7 @@ namespace CalamityModClassic1Point2.Items.DesertScourge
     	public override void SetStaticDefaults()
 		{
 			Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(3, 9));
+			ItemID.Sets.AnimatesAsSoul[Type] = true;
 		}
     	
         public override void SetDefaults()

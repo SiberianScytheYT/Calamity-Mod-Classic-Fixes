@@ -27,7 +27,7 @@ namespace CalamityModClassic1Point2.Items.Weapons
 			Item.useTime = 14;
 			Item.knockBack = 7.5f;
 			Item.UseSound = SoundID.Item1;
-			Item.DamageType = DamageClass.Melee/* tModPorter Suggestion: Consider MeleeNoSpeed for no attack speed scaling */;
+			Item.DamageType = DamageClass.MeleeNoSpeed;
 			Item.height = 38;
 			Item.value = 500000;
 			Item.rare = ItemRarityID.LightPurple;

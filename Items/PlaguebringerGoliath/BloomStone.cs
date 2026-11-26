@@ -14,6 +14,7 @@ namespace CalamityModClassic1Point2.Items.PlaguebringerGoliath
     	public override void SetStaticDefaults()
 		{
 			Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(4, 7));
+            ItemID.Sets.AnimatesAsSoul[Type] = true;
 		}
     	
         public override void SetDefaults()

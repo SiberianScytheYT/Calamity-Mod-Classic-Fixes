@@ -14,6 +14,7 @@ namespace CalamityModClassic1Point2.Items.Accessories
     	public override void SetStaticDefaults()
 		{
 			Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(5, 9));
+			ItemID.Sets.AnimatesAsSoul[Type] = true;
 		}
     	
         public override void SetDefaults()

@@ -27,7 +27,7 @@ public class TriactisTruePaladinianMageHammerofMightMelee : ModItem
 		Item.useTime = 10;
 		Item.knockBack = 50f;  //Ranges from 1 to 9.
 		Item.UseSound = SoundID.Item1;
-		Item.DamageType = DamageClass.Melee/* tModPorter Suggestion: Consider MeleeNoSpeed for no attack speed scaling */;  //Dictates whether the weapon can be "auto-fired".
+		Item.DamageType = DamageClass.MeleeNoSpeed;  //Dictates whether the weapon can be "auto-fired".
 		Item.height = 160;  //The height of the .png file in pixels divided by 2.
 		Item.value = 100000000;  //Value is calculated in copper coins.
 		Item.shoot = Mod.Find<ModProjectile>("TriactisOPHammerMelee").Type;

@@ -14,6 +14,7 @@ public class BloodlettingEssence : ModItem
 	{
  		//DisplayName.SetDefault("Bloodletting Essence");
  		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(6, 8));
+	    ItemID.Sets.AnimatesAsSoul[Type] = true;
  	}
 	
 	public override void SetDefaults()

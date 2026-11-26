@@ -19,7 +19,7 @@ public class RoyalKnivesMelee : ModItem
 	{
 		Item.width = 18;
 		Item.damage = 255;
-		Item.DamageType = DamageClass.Melee/* tModPorter Suggestion: Consider MeleeNoSpeed for no attack speed scaling */;
+		Item.DamageType = DamageClass.MeleeNoSpeed;
 		Item.noMelee = true;
 		Item.noUseGraphic = true;
 		Item.useAnimation = 12;

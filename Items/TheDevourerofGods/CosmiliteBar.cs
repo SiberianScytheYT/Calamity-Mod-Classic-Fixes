@@ -15,6 +15,7 @@ public class CosmiliteBar : ModItem
 		//DisplayName.SetDefault("Cosmilite Bar");
 		//Tooltip.SetDefault("A chunk of highly-resistant cosmic steel");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(3, 12));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 		
 	public override void SetDefaults()

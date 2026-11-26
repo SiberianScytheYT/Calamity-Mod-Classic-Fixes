@@ -14,6 +14,7 @@ public class CoreofCalamity : ModItem
 	{
 		//DisplayName.SetDefault("Core of Calamity");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(3, 16));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 	
 	public override void SetDefaults()

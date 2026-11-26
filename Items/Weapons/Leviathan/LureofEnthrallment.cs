@@ -22,6 +22,7 @@ namespace CalamityModClassic1Point2.Items.Weapons.Leviathan
 			//DisplayName.SetDefault("Pearl of Enthrallment");
 			//Tooltip.SetDefault("Summons a siren lure to fight for you\nThe lure stays above you, shooting water spears, ice mist, and treble clefs at nearby enemies");
 			Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(8, 13));
+			ItemID.Sets.AnimatesAsSoul[Type] = true;
 		}
 
 	    public override void SetDefaults()

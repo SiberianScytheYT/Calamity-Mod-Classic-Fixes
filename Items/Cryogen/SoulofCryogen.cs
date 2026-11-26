@@ -16,6 +16,7 @@ public class SoulofCryogen : ModItem
 		//DisplayName.SetDefault("Soul of Cryogen");
 		//Tooltip.SetDefault("The magic of the ancient ice castle is yours\nCounts as wings\nDecent acceleration: 1.35\nDecent flight time: 60\n10% increase to all damage and pick speed\nFrost damage added to melee swings");
 		Main.RegisterItemAnimation(Item.type, new DrawAnimationVertical(8, 4));
+		ItemID.Sets.AnimatesAsSoul[Type] = true;
 	}
 	
 	public override void SetDefaults()
