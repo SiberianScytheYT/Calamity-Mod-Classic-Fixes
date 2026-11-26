@@ -13,6 +13,8 @@ namespace CalamityModClassic1Point2.Items.SlimeGod
  		{
  			//DisplayName.SetDefault("Treasure Bag");
  			//Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
+		    ItemID.Sets.PreHardmodeLikeBossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -32,6 +34,7 @@ namespace CalamityModClassic1Point2.Items.SlimeGod
         }
         public override void ModifyItemLoot(ItemLoot itemLoot)
         {
+	        itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("SlimeGodRun").Type));
             itemLoot.Add(ItemDropRule.OneFromOptions(7, ModContent.ItemType<SlimeGodMask>(), ModContent.ItemType<SlimeGodMask2>()));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<ManaOverloader>(), 1));
             itemLoot.Add(new CommonDrop(ItemID.Gel, 1, 100, 125));

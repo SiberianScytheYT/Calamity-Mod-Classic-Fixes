@@ -13,6 +13,7 @@ namespace CalamityModClassic1Point2.Items.Calamitas
  		{
  			//DisplayName.SetDefault("Treasure Bag");
  			//Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -32,6 +33,7 @@ namespace CalamityModClassic1Point2.Items.Calamitas
 		}
         public override void ModifyItemLoot(ItemLoot itemLoot)
         {
+	        itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("CalamitasRun3").Type));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<CalamitasMask>(), 7));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<CalamityRing>(), 1));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<CalamityDust>(), 1, 14, 18));

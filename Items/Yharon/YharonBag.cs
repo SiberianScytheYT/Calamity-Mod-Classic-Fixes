@@ -13,6 +13,7 @@ namespace CalamityModClassic1Point2.Items.Yharon
  		{
  			//DisplayName.SetDefault("Treasure Bag");
  			//Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -32,6 +33,7 @@ namespace CalamityModClassic1Point2.Items.Yharon
         }
         public override void ModifyItemLoot(ItemLoot itemLoot)
         {
+	        itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Yharon").Type));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<YharonMask>(), 7));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<YharimsGift>(), 1));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<HellcasterFragment>(), 1, 5, 8));

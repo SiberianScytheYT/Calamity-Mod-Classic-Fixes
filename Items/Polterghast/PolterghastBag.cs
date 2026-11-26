@@ -15,6 +15,7 @@ namespace CalamityModClassic1Point2.Items.Polterghast
  		{
  			//DisplayName.SetDefault("Treasure Bag");
  			//Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -34,6 +35,7 @@ namespace CalamityModClassic1Point2.Items.Polterghast
         }
         public override void ModifyItemLoot(ItemLoot itemLoot)
         {
+	        itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("Polterghast").Type));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<Affliction>(), 1));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<RuinousSoul>(), 1, 15, 20));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<BansheeHook>(), 3));

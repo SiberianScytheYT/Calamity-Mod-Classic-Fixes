@@ -13,6 +13,7 @@ namespace CalamityModClassic1Point2.Items.PlaguebringerGoliath
  		{
  			//DisplayName.SetDefault("Treasure Bag");
  			//Tooltip.SetDefault("{$CommonItemTooltip.RightClickToOpen}");
+		    ItemID.Sets.BossBag[Item.type] = true;
  		}
 		
 		public override void SetDefaults()
@@ -32,6 +33,7 @@ namespace CalamityModClassic1Point2.Items.PlaguebringerGoliath
 		}
         public override void ModifyItemLoot(ItemLoot itemLoot)
         {
+	        itemLoot.Add(ItemDropRule.CoinsBasedOnNPCValue(Mod.Find<ModNPC>("PlaguebringerGoliath").Type));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<PlaguebringerGoliathMask>(), 7));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<ToxicHeart>(), 1));
             itemLoot.Add(new CommonDrop(ModContent.ItemType<PlagueCellCluster>(), 1, 13, 17));
