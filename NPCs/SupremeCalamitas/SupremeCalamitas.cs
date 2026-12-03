@@ -1194,7 +1194,7 @@ namespace CalamityModClassic1Point2.NPCs.SupremeCalamitas
 		
 		public override void ModifyIncomingHit(ref NPC.HitModifiers modifiers)
 		{
-			
+			modifiers.ModifyHitInfo += ModifyHitInfo;
 		}
 		public void ModifyHitInfo(ref NPC.HitInfo hit)
 		{
